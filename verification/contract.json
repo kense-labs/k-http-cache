@@ -1,0 +1,1 @@
+{"scope":"已具备基础可缓存条件的响应按整数秒计算当前年龄、新鲜期和强制再验证标志。支持共享与私有缓存、max-age、s-maxage、no-store、private、no-cache、must-revalidate、proxy-revalidate 和 Expires。拒绝引号参数、重复时长和溢出。未处理鉴权、方法、状态码、Vary、条件请求发送或缓存存储。","domain":"七组指令、两种缓存、八个驻留时间和四种 Age，核对新鲜期、共享覆盖、拒绝存储与相等边界。另测 Expires、重复指令和时间溢出。","mutant":["age < lifetime","age <= lifetime"]}
